@@ -1,0 +1,57 @@
+{
+  "title": "Send your first invoice",
+  "description": "A two-minute practice tour of creating and sending an invoice in Acme Books, a sample app.",
+  "language": "en",
+  "theme": {
+    "ink": "#1f2a44",
+    "accent": "#2f6fed",
+    "ring": "#9cc0ff",
+    "radius": 18
+  },
+  "intro": {
+    "title": "Welcome! 👋",
+    "html": "<p><b>🧾 Let's send your first invoice.</b></p><p>In about two minutes you'll create an invoice, add line items, and send it to a customer.</p>",
+    "image": "screens/01-dashboard.svg"
+  },
+  "steps": [
+    {
+      "image": "screens/01-dashboard.svg",
+      "target": [12, 144, 208, 184],
+      "html": "<p><b>Click Invoices</b> in the left menu to see everything you've billed.</p>",
+      "alt": "Acme Books dashboard"
+    },
+    {
+      "image": "screens/02-invoices.svg",
+      "target": [1220, 84, 1380, 124],
+      "html": "<p><b>Click New invoice</b> to start a draft.</p>",
+      "alt": "Invoice list"
+    },
+    {
+      "image": "screens/03-new-invoice.svg",
+      "info": true,
+      "focus": [272, 270, 990, 648],
+      "html": "<p>Pick the customer, then add <b>one line per product or service</b>.</p><p>Acme Books adds up the total for you.</p>",
+      "alt": "New invoice form with two line items"
+    },
+    {
+      "image": "screens/03-new-invoice.svg",
+      "target": [1216, 820, 1380, 864],
+      "html": "<p>When it looks right, <b>click Save and send</b>. Your customer gets an email with a link to pay.</p>",
+      "alt": "New invoice form, Save and send button"
+    },
+    {
+      "image": "screens/04-sent.svg",
+      "info": true,
+      "focus": [260, 234, 1380, 290],
+      "html": "<p>Your invoice is in the list as <b>Sent</b>. It changes to <b>Paid</b> on its own when the customer pays.</p>",
+      "alt": "Invoice list with the new invoice marked Sent"
+    }
+  ],
+  "outro": {
+    "title": "🎉 You sent your first invoice!",
+    "html": "<p>Next, try adding a customer from the <b>Customers</b> page.</p>",
+    "image": "screens/04-sent.svg",
+    "cta": { "text": "Open Acme Books", "url": "https://example.com" }
+  },
+  "scorm": { "version": "1.2" }
+}

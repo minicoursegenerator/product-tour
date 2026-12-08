@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
+dist/
+.preview/
+tour-sheet.html
+*-grid.html
+.preview2/
+.preview2-dist/
